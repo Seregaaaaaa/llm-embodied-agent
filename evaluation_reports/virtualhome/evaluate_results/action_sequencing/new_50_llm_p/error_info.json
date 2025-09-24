@@ -1,0 +1,338 @@
+{
+    "11_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <floor_lamp> (1000)"
+    },
+    "120_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (245)"
+    },
+    "125_2": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    },
+    "150_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "160_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "180_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (245)"
+    },
+    "205_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (169)"
+    },
+    "222_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "232_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (1001)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (1001)"
+    },
+    "310_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (169)"
+    },
+    "311_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <floor_lamp> (1000)"
+    },
+    "331_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "339_1": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    },
+    "345_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "392_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (64)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (64)"
+    },
+    "394_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (245)"
+    },
+    "432_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <floor_lamp> (1000)"
+    },
+    "443_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <floor_lamp> (1000)"
+    },
+    "445_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "511_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (245)"
+    },
+    "585_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "604_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (1000)"
+    },
+    "616_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (64)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (64)"
+    },
+    "627_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <floor_lamp> (1000)"
+    },
+    "705_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <floor_lamp> (1000)"
+    },
+    "708_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "715_2": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    },
+    "737_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "780_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (411)"
+    },
+    "812_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (169)"
+    },
+    "835_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <floor_lamp> (1000)"
+    },
+    "85_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (245)"
+    },
+    "874_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <light> (169)"
+    },
+    "1003_2": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    },
+    "115_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <computer> (417)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <computer> (417)"
+    },
+    "407_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <computer> (417)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <computer> (417)"
+    },
+    "430_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <computer> (417)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <computer> (417)"
+    },
+    "481_2": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    },
+    "622_1": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    },
+    "699_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <computer> (417)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <computer> (417)"
+    },
+    "824_1": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <computer> (417)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <computer> (417)"
+    },
+    "87_2": {
+        "executable": false,
+        "actions": [
+            "[SWITCHON] <laptop> (1000)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[SWITCHON] <laptop> (1000)"
+    },
+    "986_2": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    },
+    "996_2": {
+        "executable": false,
+        "actions": [],
+        "error_type": "parsing error",
+        "error_action": null
+    }
+}

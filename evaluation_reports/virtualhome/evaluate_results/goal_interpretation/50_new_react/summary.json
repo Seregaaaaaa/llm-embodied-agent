@@ -1,0 +1,14 @@
+{
+    "node_precision": 52.439,
+    "node_recall": 43.8776,
+    "node_f1": 47.7778,
+    "edge_precision": 0.0,
+    "edge_recall": 0.0,
+    "edge_f1": 0.0,
+    "action_precision": 8.6957,
+    "action_recall": 85.7143,
+    "action_f1": 15.7895,
+    "all_precision": 21.2355,
+    "all_recall": 42.3077,
+    "all_f1": 28.2776
+}

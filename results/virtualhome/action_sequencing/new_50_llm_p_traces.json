@@ -1,0 +1,1361 @@
+[
+  {
+    "identifier": "27_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 524
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 559
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "417_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 612
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 568
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "850_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 502
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "954_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 707
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 689
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "11_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 247
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "120_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 335
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "125_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 287
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "Undeclared predicate used: not",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 294
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Undeclared predicate used: not",
+          "Missing 'character' in :objects section.",
+          "No 'character' declared in :objects section."
+        ],
+        "pddl_length": 308
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 3
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "150_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 282
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 294
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "160_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 285
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 300
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "180_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 304
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 307
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "205_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 286
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 300
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "222_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 285
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 300
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "232_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 289
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 301
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "310_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 281
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 292
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "311_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 248
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "331_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 303
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 305
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "339_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 254
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: has_plug",
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 280
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Undeclared predicate used: not"
+        ],
+        "pddl_length": 272
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 3
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "345_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 285
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 300
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "392_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 282
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "394_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 279
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 282
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "432_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 248
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "443_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 247
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "445_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 287
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 298
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "511_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 279
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 282
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "585_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 425
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 424
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "604_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 282
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "616_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 282
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "627_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 251
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "705_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 247
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "708_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 289
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 301
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "715_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 336
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: is_plugged_out"
+        ],
+        "pddl_length": 362
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Undeclared predicate used: is_plugged_out"
+        ],
+        "pddl_length": 362
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "737_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 285
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 300
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "780_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 287
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 298
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "812_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 329
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 327
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "835_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 251
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "85_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 282
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 294
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "874_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 282
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 294
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "491_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 349
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: holds",
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 352
+      },
+      {
+        "phase": "planner_or_parse",
+        "status": "error",
+        "error": "Fast Downward failed to find a plan. Return code: 12"
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "696_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 333
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: holds",
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 349
+      },
+      {
+        "phase": "planner_or_parse",
+        "status": "error",
+        "error": "Fast Downward failed to find a plan. Return code: 12"
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "1003_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 352
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 1
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 0
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "115_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 285
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "Undeclared predicate used: is_clean",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 260
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "407_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 285
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "Undeclared predicate used: is_clean",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 260
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "430_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 264
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "481_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 415
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 418
+      },
+      {
+        "phase": "planner_or_parse",
+        "status": "error",
+        "error": "Fast Downward failed to find a plan. Return code: 12"
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "622_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 301
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: is_plugged_out",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 329
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Undeclared predicate used: is_plugged_out"
+        ],
+        "pddl_length": 329
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "699_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 308
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "824_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 264
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "87_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 333
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "986_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 298
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 297
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 1
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 0
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "996_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 297
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 283
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Missing :goal section."
+        ],
+        "pddl_length": 283
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 1
+      }
+    ],
+    "method": "llm_p"
+  }
+]

@@ -1,0 +1,1141 @@
+[
+  {
+    "identifier": "27_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 510
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 610
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "417_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 530
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 586
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "850_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 578
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "954_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 603
+      },
+      {
+        "phase": "planner_or_parse",
+        "status": "error",
+        "error": "Fast Downward failed to find a plan. Return code: 12"
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "11_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 320
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "120_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 374
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "125_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 448
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "150_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 397
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "160_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 392
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "180_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 372
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Multiple `(at character <loc>)` facts found in :init. There must be exactly one."
+        ],
+        "pddl_length": 342
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "205_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 389
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "222_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 397
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "232_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 392
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "310_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 389
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "311_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 317
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "331_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 397
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "339_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 443
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: sits"
+        ],
+        "pddl_length": 422
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "345_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 479
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 491
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "392_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 287
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "394_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 306
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "432_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 317
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "443_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 320
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "445_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 303
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "511_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 306
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "585_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 311
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "604_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 284
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "616_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 287
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "627_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 315
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "705_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 336
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "708_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 303
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "715_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 399
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: is_plugged_out"
+        ],
+        "pddl_length": 425
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Undeclared predicate used: is_plugged_out"
+        ],
+        "pddl_length": 425
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "737_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 397
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "780_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 303
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "812_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 423
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "835_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 323
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "85_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 397
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "874_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 389
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "491_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 388
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: holds",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 432
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Undeclared predicate used: holds"
+        ],
+        "pddl_length": 432
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "696_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 413
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: character",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 419
+      },
+      {
+        "phase": "planner_or_parse",
+        "status": "error",
+        "error": "Fast Downward failed to find a plan. Return code: 12"
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "1003_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 1018
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "115_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 436
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 2
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "407_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 465
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 2
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "430_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 663
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 2
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "481_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 458
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 1
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 0
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "622_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 577
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "Undeclared predicate used: is_plugged_out"
+        ],
+        "pddl_length": 574
+      },
+      {
+        "node": "correct",
+        "attempt": 2,
+        "errors_sample": [
+          "Invalid typing: 'character - object'. Should be 'character - character'.",
+          "Undeclared predicate used: is_plugged_out",
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 601
+      },
+      {
+        "phase": "graph_end",
+        "status": "invalid_pddl",
+        "attempts": 3,
+        "errors_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "699_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 330
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 370
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 1
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "824_1",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 663
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 2
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "87_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 908
+      },
+      {
+        "node": "correct",
+        "attempt": 1,
+        "errors_sample": [
+          "'character' must be declared with type 'character' (e.g., 'character - character')."
+        ],
+        "pddl_length": 920
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 3
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 2
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "986_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 469
+      },
+      {
+        "phase": "planner",
+        "status": "solved",
+        "plan_lines": 1
+      },
+      {
+        "phase": "parse",
+        "status": "ok",
+        "actions_count": 0
+      }
+    ],
+    "method": "llm_p"
+  },
+  {
+    "identifier": "996_2",
+    "trace": [
+      {
+        "node": "generate",
+        "attempt": 1,
+        "pddl_length": 375
+      },
+      {
+        "phase": "planner_or_parse",
+        "status": "error",
+        "error": "Fast Downward failed to find a plan. Return code: 30"
+      }
+    ],
+    "method": "llm_p"
+  }
+]

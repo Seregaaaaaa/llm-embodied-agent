@@ -1,0 +1,18 @@
+[
+    {
+        "identifier": "scene_1_27_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_jacket.1003, washing_machine.1001) and ONTOP(soap.1002, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_417_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1002, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1003, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1000)\",\n    \"ONTOP(soap.1005, washing_machine.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_850_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"CLOSED(washing_machine.1000)\",\n    \"OPEN(washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"ONTOP(laundry_detergent.1002, washing_machine.1000)\",\n    \"ON(washing_machine.1000)\",\n    \"CLOSED(washing_machine.1000)\",\n    \"PLUGGED_IN(washing_machine.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_954_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"CLOSED(washing_machine.1001) and PLUGGED_IN(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1001)\",\n    \"ONTOP(clothes_underwear.1005, washing_machine.1001)\",\n    \"ONTOP(clothes_dress.1002, washing_machine.1001)\",\n    \"ONTOP(soap.1006, washing_machine.1001)\",\n    \"ONTOP(clothes_pants.1003, washing_machine.1001)\"\n  ]\n}\n```"
+    }
+]

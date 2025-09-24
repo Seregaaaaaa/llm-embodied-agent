@@ -1,0 +1,602 @@
+[
+  {
+    "identifier": "scene_1_27_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Wash clothes\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| basket_for_clothes.1000 | placable_objects | ['CAN_OPEN', 'CONTAINERS', 'GRABBABLE', 'MOVABLE'] |\n| washing_machine.1001 | placable_objects | ['CAN_OPEN', 'CONTAINERS', 'HAS_PLUG', 'HAS_SWITCH', 'RECIPIENT'] |\n| soap.1002 | placable_objects | ['CREAM', 'GRABBABLE', 'MOVABLE'] |\n| clothes_jacket.1003 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n\n## Initial States\nCLEAN(washing_machine.1001)\nCLOSED(washing_machine.1001)\nOFF(washing_machine.1001)\nPLUGGED_IN(washing_machine.1001)\nINSIDE(character.65, bathroom.1)\nINSIDE(clothes_jacket.1003, washing_machine.1001)\n\n## Goal States\n[States]\nCLOSED(washing_machine.1001)\nON(washing_machine.1001)\nPLUGGED_IN(washing_machine.1001)\nONTOP(clothes_jacket.1003, washing_machine.1001)\nONTOP(soap.1002, washing_machine.1001)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_jacket.1003, washing_machine.1001)\",\n    \"ONTOP(soap.1002, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_jacket.1003, washing_machine.1001)\",\n    \"ONTOP(soap.1002, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_417_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Wash clothes\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| washing_machine.1000 | placable_objects | ['CAN_OPEN', 'CONTAINERS', 'HAS_PLUG', 'HAS_SWITCH', 'RECIPIENT'] |\n| clothes_pants.1001 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| clothes_pants.1002 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| clothes_shirt.1003 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| clothes_shirt.1004 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| soap.1005 | placable_objects | ['CREAM', 'GRABBABLE', 'MOVABLE'] |\n\n## Initial States\nCLEAN(washing_machine.1000)\nCLOSED(washing_machine.1000)\nOFF(washing_machine.1000)\nPLUGGED_IN(washing_machine.1000)\nINSIDE(soap.1005, washing_machine.1000)\nINSIDE(clothes_pants.1001, washing_machine.1000)\nINSIDE(clothes_pants.1002, washing_machine.1000)\nINSIDE(clothes_shirt.1003, washing_machine.1000)\nINSIDE(clothes_shirt.1004, washing_machine.1000)\n\n## Goal States\n[States]\nCLOSED(washing_machine.1000)\nON(washing_machine.1000)\nPLUGGED_IN(washing_machine.1000)\nONTOP(clothes_pants.1002, washing_machine.1000)\nONTOP(clothes_shirt.1004, washing_machine.1000)\nONTOP(soap.1005, washing_machine.1000)\nONTOP(clothes_shirt.1003, washing_machine.1000)\nONTOP(clothes_pants.1001, washing_machine.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1002, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1000)\",\n    \"ONTOP(soap.1005, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1003, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"CLOSED(washing_machine.1000)\",\n    \"ON(washing_machine.1000)\",\n    \"PLUGGED_IN(washing_machine.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1002, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1000)\",\n    \"ONTOP(soap.1005, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1003, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"CLOSED(washing_machine.1000)\",\n    \"ON(washing_machine.1000)\",\n    \"PLUGGED_IN(washing_machine.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_850_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Wash clothes\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| washing_machine.1000 | placable_objects | ['CAN_OPEN', 'CONTAINERS', 'HAS_PLUG', 'HAS_SWITCH', 'RECIPIENT'] |\n| clothes_pants.1001 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| laundry_detergent.1002 | placable_objects | ['GRABBABLE', 'MOVABLE', 'POURABLE'] |\n\n## Initial States\nCLEAN(washing_machine.1000)\nCLOSED(washing_machine.1000)\nOFF(washing_machine.1000)\nPLUGGED_IN(washing_machine.1000)\nINSIDE(character.65, dining_room.201)\nINSIDE(clothes_pants.1001, washing_machine.1000)\n\n## Goal States\n[States]\nCLOSED(washing_machine.1000)\nON(washing_machine.1000)\nPLUGGED_IN(washing_machine.1000)\nONTOP(laundry_detergent.1002, washing_machine.1000)\nONTOP(clothes_pants.1001, washing_machine.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1000)\",\n    \"ONTOP(laundry_detergent.1002, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"CLOSED(washing_machine.1000)\",\n    \"ON(washing_machine.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1000)\",\n    \"ONTOP(laundry_detergent.1002, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"CLOSED(washing_machine.1000)\",\n    \"ON(washing_machine.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_954_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Wash clothes\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| washing_machine.1001 | placable_objects | ['CAN_OPEN', 'CONTAINERS', 'HAS_PLUG', 'HAS_SWITCH', 'RECIPIENT'] |\n| clothes_dress.1002 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| clothes_pants.1003 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| clothes_shirt.1004 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| clothes_underwear.1005 | placable_objects | ['CLOTHES', 'GRABBABLE', 'HANGABLE', 'MOVABLE'] |\n| soap.1006 | placable_objects | ['CREAM', 'GRABBABLE', 'MOVABLE'] |\n\n## Initial States\nCLEAN(washing_machine.1001)\nCLOSED(washing_machine.1001)\nOFF(washing_machine.1001)\nPLUGGED_IN(washing_machine.1001)\nINSIDE(clothes_underwear.1005, washing_machine.1001)\nINSIDE(character.65, home_office.319)\nINSIDE(soap.1006, washing_machine.1001)\nINSIDE(clothes_shirt.1004, washing_machine.1001)\nINSIDE(clothes_pants.1003, washing_machine.1001)\nINSIDE(clothes_dress.1002, washing_machine.1001)\n\n## Goal States\n[States]\nCLOSED(washing_machine.1001)\nON(washing_machine.1001)\nPLUGGED_IN(washing_machine.1001)\nONTOP(clothes_shirt.1004, washing_machine.1001)\nONTOP(clothes_underwear.1005, washing_machine.1001)\nONTOP(clothes_dress.1002, washing_machine.1001)\nONTOP(clothes_pants.1003, washing_machine.1001)\nONTOP(soap.1006, washing_machine.1001)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_underwear.1005, washing_machine.1001)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1001)\",\n    \"ONTOP(clothes_pants.1003, washing_machine.1001)\",\n    \"ONTOP(clothes_dress.1002, washing_machine.1001)\",\n    \"ONTOP(soap.1006, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\",\n    \"PLUGGED_IN(washing_machine.1001)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_underwear.1005, washing_machine.1001)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1001)\",\n    \"ONTOP(clothes_pants.1003, washing_machine.1001)\",\n    \"ONTOP(clothes_dress.1002, washing_machine.1001)\",\n    \"ONTOP(soap.1006, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\",\n    \"PLUGGED_IN(washing_machine.1001)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_11_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| dining_room.201 | Rooms | [] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(floor_lamp.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_120_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_125_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_OUT(light.411)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"PLUGGED_IN(light.411)\",\n    \"ON(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"PLUGGED_IN(light.411)\",\n    \"ON(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_150_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_160_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| controller.1000 | placable_objects | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| controller.1001 | placable_objects | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| light.1002 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.1002)\nOFF(light.1002)\nPLUGGED_IN(light.1002)\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(light.1002)\nPLUGGED_IN(light.1002)\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.1002)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.1002)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.1002)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.1002)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_180_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\nSITTING(character.65)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_205_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| light.169 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| home_office.319 | Rooms | [] |\n\n## Initial States\nCLEAN(light.169)\nOFF(light.169)\nPLUGGED_IN(light.169)\nINSIDE(character.65, home_office.319)\n\n## Goal States\n[States]\nON(light.169)\nPLUGGED_IN(light.169)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_222_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_232_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.1000 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.1001 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\nCLEAN(light.1001)\nOFF(light.1001)\nPLUGGED_IN(light.1001)\nCLEAN(light.1000)\nOFF(light.1000)\nPLUGGED_IN(light.1000)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\nON(light.1001)\nPLUGGED_IN(light.1001)\nON(light.1000)\nPLUGGED_IN(light.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"ON(light.1001)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.245)\",\n    \"PLUGGED_IN(light.1001)\",\n    \"PLUGGED_IN(light.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"ON(light.1001)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.245)\",\n    \"PLUGGED_IN(light.1001)\",\n    \"PLUGGED_IN(light.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_310_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| light.169 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| dining_room.201 | Rooms | [] |\n\n## Initial States\nCLEAN(light.169)\nOFF(light.169)\nPLUGGED_IN(light.169)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(light.169)\nPLUGGED_IN(light.169)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_311_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(floor_lamp.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_331_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_345_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| filing_cabinet.399 | Furniture | ['CAN_OPEN', 'CONTAINERS', 'SURFACES'] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| remote_control.1000 | placable_objects | ['GRABBABLE', 'HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nINSIDE(character.65, dining_room.201)\nONTOP(remote_control.1000, filing_cabinet.399)\n\n## Goal States\n[States]\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_392_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| light.64 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| character.65 | Characters | [] |\n\n## Initial States\nCLEAN(light.64)\nOFF(light.64)\nPLUGGED_IN(light.64)\n\n## Goal States\n[States]\nON(light.64)\nPLUGGED_IN(light.64)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_394_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_432_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(floor_lamp.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_443_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| dining_room.201 | Rooms | [] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(floor_lamp.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_445_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.1000 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nCLEAN(light.1000)\nOFF(light.1000)\nPLUGGED_IN(light.1000)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nON(light.1000)\nPLUGGED_IN(light.1000)\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_511_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_585_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.1000 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| floor_lamp.1001 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\nCLEAN(light.1000)\nOFF(light.1000)\nPLUGGED_IN(light.1000)\nCLEAN(floor_lamp.1001)\nOFF(floor_lamp.1001)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\nON(light.1000)\nPLUGGED_IN(light.1000)\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_604_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| light.64 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| character.65 | Characters | [] |\n| light.1000 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.1000)\nOFF(light.1000)\nPLUGGED_IN(light.1000)\nCLEAN(light.64)\nOFF(light.64)\nPLUGGED_IN(light.64)\n\n## Goal States\n[States]\nON(light.64)\nPLUGGED_IN(light.64)\nON(light.1000)\nPLUGGED_IN(light.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_616_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| light.64 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| character.65 | Characters | [] |\n\n## Initial States\nCLEAN(light.64)\nOFF(light.64)\nPLUGGED_IN(light.64)\n\n## Goal States\n[States]\nON(light.64)\nPLUGGED_IN(light.64)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_705_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nON(floor_lamp.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_708_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| light.169 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nCLEAN(light.169)\nOFF(light.169)\nPLUGGED_IN(light.169)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(light.169)\nPLUGGED_IN(light.169)\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_715_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| light.169 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nCLEAN(light.169)\nOFF(light.169)\nPLUGGED_OUT(light.169)\n\n## Goal States\n[States]\nON(light.169)\nPLUGGED_IN(light.169)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"PLUGGED_IN(light.169)\",\n    \"ON(light.169)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"PLUGGED_IN(light.169)\",\n    \"ON(light.169)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_737_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_780_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| dining_room.201 | Rooms | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.411 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| light.1000 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.411)\nOFF(light.411)\nPLUGGED_IN(light.411)\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\nCLEAN(light.1000)\nOFF(light.1000)\nPLUGGED_IN(light.1000)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\nON(light.1000)\nPLUGGED_IN(light.1000)\nON(light.411)\nPLUGGED_IN(light.411)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_812_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| light.169 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| dining_room.201 | Rooms | [] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nCLEAN(light.169)\nOFF(light.169)\nPLUGGED_IN(light.169)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(light.169)\nPLUGGED_IN(light.169)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_835_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| floor_lamp.1000 | placable_objects | ['HAS_SWITCH', 'MOVABLE'] |\n\n## Initial States\nCLEAN(floor_lamp.1000)\nOFF(floor_lamp.1000)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(floor_lamp.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_85_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| light.245 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n| home_office.319 | Rooms | [] |\n\n## Initial States\nCLEAN(light.245)\nOFF(light.245)\nPLUGGED_IN(light.245)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(light.245)\nPLUGGED_IN(light.245)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_874_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Turn on light\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| light.169 | Electronics | ['HAS_PLUG', 'HAS_SWITCH'] |\n\n## Initial States\nCLEAN(light.169)\nOFF(light.169)\nPLUGGED_IN(light.169)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(light.169)\nPLUGGED_IN(light.169)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_491_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Brush teeth\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| toothbrush.1000 | placable_objects | ['GRABBABLE', 'MOVABLE', 'RECIPIENT'] |\n| tooth_paste.1001 | placable_objects | ['CAN_OPEN', 'CREAM', 'GRABBABLE', 'MOVABLE', 'POURABLE'] |\n\n## Initial States\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nHOLDS_LH(character.65, tooth_paste.1001)\nHOLDS_RH(character.65, toothbrush.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"HOLDS_LH(character.65, tooth_paste.1001)\",\n    \"HOLDS_RH(character.65, toothbrush.1000)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"HOLDS_LH(character.65, tooth_paste.1001)\",\n    \"HOLDS_RH(character.65, toothbrush.1000)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_696_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Brush teeth\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| tooth_paste.1000 | placable_objects | ['CAN_OPEN', 'CREAM', 'GRABBABLE', 'MOVABLE', 'POURABLE'] |\n| toothbrush.1001 | placable_objects | ['GRABBABLE', 'MOVABLE', 'RECIPIENT'] |\n\n## Initial States\nINSIDE(character.65, home_office.319)\n\n## Goal States\n[States]\nHOLDS_RH(character.65, tooth_paste.1000)\nHOLDS_LH(character.65, toothbrush.1001)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"GRABBABLE(tooth_paste.1000)\",\n    \"HOLDS_RH(character.65, tooth_paste.1000)\",\n    \"GRABBABLE(toothbrush.1001)\",\n    \"HOLDS_LH(character.65, toothbrush.1001)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"GRABBABLE(tooth_paste.1000)\",\n    \"HOLDS_RH(character.65, tooth_paste.1000)\",\n    \"GRABBABLE(toothbrush.1001)\",\n    \"HOLDS_LH(character.65, toothbrush.1001)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_1003_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| floor.208 | Floor | ['SURFACES'] |\n| wall.213 | Walls | [] |\n| home_office.319 | Rooms | [] |\n| floor.325 | Floors | ['SURFACES'] |\n| floor.326 | Floors | ['SURFACES'] |\n| wall.330 | Walls | [] |\n| wall.331 | Walls | [] |\n| doorjamb.346 | Doors | [] |\n| walllamp.351 | Lamps | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| desk.357 | Furniture | ['MOVABLE', 'SURFACES'] |\n| powersocket.412 | Electronics | [] |\n| mouse.413 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| mousepad.414 | Electronics | ['MOVABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| cpuscreen.416 | Electronics | [] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n\n## Initial States\nONTOP(keyboard.415, desk.357)\nONTOP(mouse.413, mousepad.414)\nONTOP(mouse.413, desk.357)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nNone\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\nSWITCHOFF\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_115_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n\n## Initial States\nCLEAN(computer.417)\nOFF(computer.417)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(computer.417)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(computer.417)\",\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(computer.417)\",\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_407_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n| address_book.1000 | placable_objects | ['CAN_OPEN', 'CUTTABLE', 'GRABBABLE', 'HAS_PAPER', 'MOVABLE', 'READABLE'] |\n\n## Initial States\nCLEAN(computer.417)\nOFF(computer.417)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nON(computer.417)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415, computer.417)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415, computer.417)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_430_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| desk.357 | Furniture | ['MOVABLE', 'SURFACES'] |\n| mouse.413 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| mousepad.414 | Electronics | ['MOVABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| cpuscreen.416 | Electronics | [] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n\n## Initial States\nCLEAN(computer.417)\nOFF(computer.417)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nON(computer.417)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415, desk.357)\",\n    \"ON(mouse.413, mousepad.414)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415, desk.357)\",\n    \"ON(mouse.413, mousepad.414)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_481_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| mouse.413 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n| mail.1000 | placable_objects | ['CAN_OPEN', 'GRABBABLE', 'HAS_PAPER', 'MOVABLE', 'READABLE'] |\n| button.1001 | placable_objects | ['GRABBABLE', 'MOVABLE'] |\n\n## Initial States\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nNone\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\nSWITCHOFF\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_622_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| mouse.413 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n\n## Initial States\nCLEAN(mouse.413)\nPLUGGED_OUT(mouse.413)\nCLEAN(computer.417)\nOFF(computer.417)\nCLEAN(keyboard.415)\nPLUGGED_OUT(keyboard.415)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(computer.417)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"PLUGGED_IN(mouse.413)\",\n    \"PLUGGED_IN(keyboard.415)\",\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"PLUGGED_IN(mouse.413)\",\n    \"PLUGGED_IN(keyboard.415)\",\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_699_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n| mail.1000 | placable_objects | ['CAN_OPEN', 'GRABBABLE', 'HAS_PAPER', 'MOVABLE', 'READABLE'] |\n| check.1001 | placable_objects | ['GRABBABLE', 'HAS_PAPER', 'MOVABLE', 'READABLE'] |\n\n## Initial States\nCLEAN(mail.1000)\nCLOSED(mail.1000)\nCLEAN(computer.417)\nOFF(computer.417)\nINSIDE(character.65, dining_room.201)\nINSIDE(check.1001, mail.1000)\n\n## Goal States\n[States]\nON(computer.417)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(mail.1000)\",\n    \"ONTOP(check.1001, mail.1000)\",\n    \"ONTOP(mail.1000, desk.356)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(mail.1000)\",\n    \"ONTOP(check.1001, mail.1000)\",\n    \"ONTOP(mail.1000, desk.356)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_824_1",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| desk.357 | Furniture | ['MOVABLE', 'SURFACES'] |\n| mouse.413 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| mousepad.414 | Electronics | ['MOVABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| cpuscreen.416 | Electronics | [] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n\n## Initial States\nCLEAN(computer.417)\nOFF(computer.417)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nON(computer.417)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415, desk.357)\",\n    \"ON(mouse.413, mousepad.414)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415, desk.357)\",\n    \"ON(mouse.413, mousepad.414)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_87_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| floor.208 | Floor | ['SURFACES'] |\n| wall.213 | Walls | [] |\n| home_office.319 | Rooms | [] |\n| floor.325 | Floors | ['SURFACES'] |\n| floor.326 | Floors | ['SURFACES'] |\n| wall.330 | Walls | [] |\n| wall.331 | Walls | [] |\n| doorjamb.346 | Doors | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| desk.357 | Furniture | ['MOVABLE', 'SURFACES'] |\n| powersocket.412 | Electronics | [] |\n| mouse.413 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| mousepad.414 | Electronics | ['MOVABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| cpuscreen.416 | Electronics | [] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n| laptop.1000 | placable_objects | ['GRABBABLE', 'HAS_PLUG', 'HAS_SWITCH', 'LOOKABLE', 'MOVABLE'] |\n\n## Initial States\nCLEAN(laptop.1000)\nOFF(laptop.1000)\nPLUGGED_IN(laptop.1000)\nINSIDE(character.65, dining_room.201)\nONTOP(mouse.413, mousepad.414)\nONTOP(mouse.413, desk.357)\n\n## Goal States\n[States]\nON(laptop.1000)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(laptop.1000)\",\n    \"TYPE\"\n  ],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(laptop.1000)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(laptop.1000)\",\n    \"TYPE\"\n  ],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(laptop.1000)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_986_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| home_office.319 | Rooms | [] |\n| chair.356 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| keyboard.415 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n| computer.417 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n| hair.2012 | placable_objects | ['BODY_PART', 'CUTTABLE', 'GRABBABLE', 'MOVABLE'] |\n\n## Initial States\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nNone\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\nSWITCHOFF\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_996_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Write an email\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| chair.1000 | Furniture | ['GRABBABLE', 'MOVABLE', 'SITTABLE', 'SURFACES'] |\n| computer.1001 | Electronics | ['HAS_SWITCH', 'LOOKABLE'] |\n| keyboard.1002 | Electronics | ['GRABBABLE', 'HAS_PLUG', 'MOVABLE'] |\n\n## Initial States\nCLEAN(computer.1001)\nOFF(computer.1001)\nINSIDE(character.65, dining_room.201)\n\n## Goal States\n[States]\nON(computer.1001)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nTYPE\n\n## Necessity to Use Actions\nYes\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(computer.1001)\",\n    \"TYPE\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(computer.1001)\",\n    \"TYPE\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_1004_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Put groceries in Fridge\n\n## Relevant Objects in the Scene\n| character.65 | Characters | [] |\n| bedroom.67 | Rooms | [] |\n| dining_room.201 | Rooms | [] |\n| freezer.289 | Appliances | ['CAN_OPEN', 'CONTAINERS', 'HAS_PLUG', 'HAS_SWITCH'] |\n| food_food.1000 | placable_objects | ['CUTTABLE', 'EATABLE', 'GRABBABLE', 'MOVABLE'] |\n\n## Initial States\nCLEAN(freezer.289)\nCLOSED(freezer.289)\nPLUGGED_IN(freezer.289)\nINSIDE(character.65, bedroom.67)\n\n## Goal States\n[States]\nOPEN(freezer.289)\nPLUGGED_IN(freezer.289)\nINSIDE(food_food.1000, freezer.289)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(freezer.289)\",\n    \"INSIDE(food_food.1000, freezer.289)\",\n    \"CLOSED(freezer.289)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(freezer.289)\",\n    \"INSIDE(food_food.1000, freezer.289)\",\n    \"CLOSED(freezer.289)\"\n  ]\n}\n```"
+      }
+    ]
+  },
+  {
+    "identifier": "scene_1_152_2",
+    "trace": [
+      {
+        "iteration": 1,
+        "type": "subgoal_decomposition",
+        "prompt": "Now, it is time for you to generate the subgoal plan for the following task.\n# Target Task: Task category is Put groceries in Fridge\n\n## Relevant Objects in the Scene\n| bathroom.1 | Rooms | [] |\n| character.65 | Characters | [] |\n| dining_room.201 | Rooms | [] |\n| freezer.289 | Appliances | ['CAN_OPEN', 'CONTAINERS', 'HAS_PLUG', 'HAS_SWITCH'] |\n| food_food.1000 | placable_objects | ['CUTTABLE', 'EATABLE', 'GRABBABLE', 'MOVABLE'] |\n\n## Initial States\nCLEAN(freezer.289)\nCLOSED(freezer.289)\nPLUGGED_IN(freezer.289)\nINSIDE(character.65, bathroom.1)\n\n## Goal States\n[States]\nOPEN(freezer.289)\nPLUGGED_IN(freezer.289)\nINSIDE(food_food.1000, freezer.289)\n[Actions Must Include]: Actions are listed in the execution order, each line is one action to satisfy. If \"A or B or ...\" is presented in one line, then only one of them needs to be satisfied.\nNone\n\n## Necessity to Use Actions\nNo\n\n## Output: Based on initial states in this task, achieve final goal states logically and reasonably. It does not matter which state should be satisfied first, as long as all goal states can be satisfied at the end. Make sure your output follows the json format. Do not include irrelevant information, only output json object.",
+        "response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(freezer.289)\",\n    \"INSIDE(food_food.1000, freezer.289)\",\n    \"CLOSED(freezer.289)\"\n  ]\n}\n```",
+        "raw_response": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(freezer.289)\",\n    \"INSIDE(food_food.1000, freezer.289)\",\n    \"CLOSED(freezer.289)\"\n  ]\n}\n```"
+      }
+    ]
+  }
+]

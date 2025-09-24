@@ -1,0 +1,23 @@
+{
+    "trajectory_evaluation": {
+        "execution_success_rate": 0.78,
+        "grammar_error": {
+            "parsing": 0.0,
+            "hallucination": 0.02,
+            "predicate_argument_number": 0.18
+        },
+        "runtime_error": {
+            "wrong_order": 0.0,
+            "missing_step": 0.02,
+            "additional_step": 0.6,
+            "affordance": 0.0
+        }
+    },
+    "goal_evaluation": {
+        "task_success_rate": 0.74,
+        "state_goal": 0.902,
+        "relation_goal": 0.9,
+        "action_goal": 0.0,
+        "overall_goal": 0.8088
+    }
+}

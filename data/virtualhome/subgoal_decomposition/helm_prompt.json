@@ -1,0 +1,10 @@
+[
+    {
+        "identifier": "test_wash_clothes_001",
+        "llm_prompt": "# Target Task: Task category is Wash clothes\n## Initial States\nCLOSED(washing_machine.1001)\nOFF(washing_machine.1001)\nPLUGGED_IN(washing_machine.1001)\nINSIDE(clothes_jacket.1003, washing_machine.1001)\n## Goal States\nCLOSED(washing_machine.1001)\nON(washing_machine.1001)\nPLUGGED_IN(washing_machine.1001)\nONTOP(clothes_jacket.1003, washing_machine.1001)\nONTOP(soap.1002, washing_machine.1001)"
+    },
+    {
+        "identifier": "test_make_coffee_002",
+        "llm_prompt": "# Target Task: Task category is Make coffee\n## Initial States\nCLOSED(coffee_machine.2001)\nOFF(coffee_machine.2001)\nPLUGGED_IN(coffee_machine.2001)\nEMPTY(coffee_machine.2001)\n## Goal States\nCLOSED(coffee_machine.2001)\nON(coffee_machine.2001)\nPLUGGED_IN(coffee_machine.2001)\nONTOP(coffee_grounds.2002, coffee_machine.2001)\nONTOP(water.2003, coffee_machine.2001)"
+    }
+]

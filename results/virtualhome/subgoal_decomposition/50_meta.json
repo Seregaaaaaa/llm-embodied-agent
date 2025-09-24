@@ -1,0 +1,307 @@
+{
+    "file": "/Users/sergei/Desktop/intership_project/llm-embodied-agent/results/virtualhome/subgoal_decomposition/50_outputs.json",
+    "tasks": 50,
+    "total_runtime_sec": 228.692,
+    "per_task": [
+        {
+            "identifier": "scene_1_27_2",
+            "runtime_sec": 5.526,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_417_1",
+            "runtime_sec": 8.04,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_850_1",
+            "runtime_sec": 5.515,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_954_2",
+            "runtime_sec": 8.108,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_11_1",
+            "runtime_sec": 3.571,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_120_1",
+            "runtime_sec": 4.546,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_125_2",
+            "runtime_sec": 3.566,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_150_2",
+            "runtime_sec": 3.535,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_160_1",
+            "runtime_sec": 4.959,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_180_2",
+            "runtime_sec": 4.041,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_205_1",
+            "runtime_sec": 4.009,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_222_1",
+            "runtime_sec": 3.519,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_232_2",
+            "runtime_sec": 5.918,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_310_1",
+            "runtime_sec": 4.053,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_311_1",
+            "runtime_sec": 3.619,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_331_2",
+            "runtime_sec": 3.577,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_345_1",
+            "runtime_sec": 3.795,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_392_1",
+            "runtime_sec": 4.089,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_394_2",
+            "runtime_sec": 4.234,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_432_1",
+            "runtime_sec": 4.329,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_443_2",
+            "runtime_sec": 4.245,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_445_1",
+            "runtime_sec": 5.23,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_511_1",
+            "runtime_sec": 4.183,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_585_1",
+            "runtime_sec": 6.235,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_604_2",
+            "runtime_sec": 5.112,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_616_1",
+            "runtime_sec": 4.083,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_705_1",
+            "runtime_sec": 4.256,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_708_1",
+            "runtime_sec": 5.192,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_715_2",
+            "runtime_sec": 4.277,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_737_2",
+            "runtime_sec": 4.252,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_780_1",
+            "runtime_sec": 6.266,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_812_1",
+            "runtime_sec": 3.981,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_835_2",
+            "runtime_sec": 3.907,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_85_2",
+            "runtime_sec": 4.176,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_874_2",
+            "runtime_sec": 3.605,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_491_2",
+            "runtime_sec": 4.015,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_696_1",
+            "runtime_sec": 4.925,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_1003_2",
+            "runtime_sec": 4.817,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_115_2",
+            "runtime_sec": 4.405,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_407_1",
+            "runtime_sec": 4.309,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_430_1",
+            "runtime_sec": 4.846,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_481_2",
+            "runtime_sec": 4.011,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_622_1",
+            "runtime_sec": 4.763,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_699_1",
+            "runtime_sec": 5.155,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_824_1",
+            "runtime_sec": 4.894,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_87_2",
+            "runtime_sec": 5.259,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_986_2",
+            "runtime_sec": 4.058,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_996_2",
+            "runtime_sec": 3.394,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_1004_2",
+            "runtime_sec": 4.148,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "scene_1_152_2",
+            "runtime_sec": 4.145,
+            "schema_valid": true,
+            "validation_error": null
+        }
+    ]
+}

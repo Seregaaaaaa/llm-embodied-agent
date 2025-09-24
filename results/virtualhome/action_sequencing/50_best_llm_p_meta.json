@@ -1,0 +1,461 @@
+{
+    "file": "/Users/sergei/Desktop/intership_project/llm-embodied-agent/results/virtualhome/action_sequencing/50_best_llm_p_outputs.json",
+    "method": "llm_p",
+    "tasks": 50,
+    "total_runtime_sec": 470.055,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "total_tokens": 0,
+    "per_task": [
+        {
+            "identifier": "27_2",
+            "runtime_sec": 13.381,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "417_1",
+            "runtime_sec": 15.205,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "850_1",
+            "runtime_sec": 8.217,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "954_2",
+            "runtime_sec": 15.386,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "11_1",
+            "runtime_sec": 5.469,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "120_1",
+            "runtime_sec": 6.49,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "125_2",
+            "runtime_sec": 13.283,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "150_2",
+            "runtime_sec": 9.514,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "160_1",
+            "runtime_sec": 10.187,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "180_2",
+            "runtime_sec": 9.733,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "205_1",
+            "runtime_sec": 9.41,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "222_1",
+            "runtime_sec": 9.571,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "232_2",
+            "runtime_sec": 9.552,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "310_1",
+            "runtime_sec": 9.484,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "311_1",
+            "runtime_sec": 5.539,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "331_2",
+            "runtime_sec": 9.531,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "339_1",
+            "runtime_sec": 8.869,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "345_1",
+            "runtime_sec": 9.719,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "392_1",
+            "runtime_sec": 5.859,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "394_2",
+            "runtime_sec": 9.326,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "432_1",
+            "runtime_sec": 5.53,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "443_2",
+            "runtime_sec": 5.524,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "445_1",
+            "runtime_sec": 9.795,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "511_1",
+            "runtime_sec": 9.845,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "585_1",
+            "runtime_sec": 12.552,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "604_2",
+            "runtime_sec": 5.955,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "616_1",
+            "runtime_sec": 5.901,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "627_1",
+            "runtime_sec": 5.519,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "705_1",
+            "runtime_sec": 5.778,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "708_1",
+            "runtime_sec": 9.514,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "715_2",
+            "runtime_sec": 15.646,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "737_2",
+            "runtime_sec": 9.598,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "780_1",
+            "runtime_sec": 9.667,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "812_1",
+            "runtime_sec": 10.404,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "835_2",
+            "runtime_sec": 5.644,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "85_2",
+            "runtime_sec": 9.516,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "874_2",
+            "runtime_sec": 9.395,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "491_2",
+            "runtime_sec": 13.115,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "696_1",
+            "runtime_sec": 12.944,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "1003_2",
+            "runtime_sec": 7.701,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "115_2",
+            "runtime_sec": 11.984,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "407_1",
+            "runtime_sec": 12.747,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "430_1",
+            "runtime_sec": 5.668,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "481_2",
+            "runtime_sec": 11.422,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "622_1",
+            "runtime_sec": 14.992,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "699_1",
+            "runtime_sec": 6.847,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "824_1",
+            "runtime_sec": 5.669,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "87_2",
+            "runtime_sec": 8.339,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "986_2",
+            "runtime_sec": 10.051,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        },
+        {
+            "identifier": "996_2",
+            "runtime_sec": 9.071,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "schema_valid": true,
+            "validation_error": null
+        }
+    ]
+}

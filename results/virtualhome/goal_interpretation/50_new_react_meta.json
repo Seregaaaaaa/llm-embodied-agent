@@ -1,0 +1,361 @@
+{
+    "file": "/Users/sergei/Desktop/intership_project/llm-embodied-agent/results/virtualhome/goal_interpretation/50_new_react_outputs.json",
+    "method": "react",
+    "tasks": 50,
+    "total_runtime_sec": 814.613,
+    "total_input_tokens": 100116,
+    "total_output_tokens": 6673,
+    "total_tokens": 106789,
+    "per_task": [
+        {
+            "identifier": "27_2",
+            "runtime_sec": 16.185,
+            "input_tokens": 2073,
+            "output_tokens": 309,
+            "total_tokens": 2382
+        },
+        {
+            "identifier": "417_1",
+            "runtime_sec": 15.724,
+            "input_tokens": 2136,
+            "output_tokens": 264,
+            "total_tokens": 2400
+        },
+        {
+            "identifier": "850_1",
+            "runtime_sec": 12.261,
+            "input_tokens": 2040,
+            "output_tokens": 182,
+            "total_tokens": 2222
+        },
+        {
+            "identifier": "954_2",
+            "runtime_sec": 16.413,
+            "input_tokens": 2196,
+            "output_tokens": 328,
+            "total_tokens": 2524
+        },
+        {
+            "identifier": "11_1",
+            "runtime_sec": 8.716,
+            "input_tokens": 1914,
+            "output_tokens": 78,
+            "total_tokens": 1992
+        },
+        {
+            "identifier": "120_1",
+            "runtime_sec": 17.837,
+            "input_tokens": 1976,
+            "output_tokens": 68,
+            "total_tokens": 2044
+        },
+        {
+            "identifier": "125_2",
+            "runtime_sec": 22.866,
+            "input_tokens": 2008,
+            "output_tokens": 63,
+            "total_tokens": 2071
+        },
+        {
+            "identifier": "150_2",
+            "runtime_sec": 20.249,
+            "input_tokens": 1920,
+            "output_tokens": 63,
+            "total_tokens": 1983
+        },
+        {
+            "identifier": "160_1",
+            "runtime_sec": 23.33,
+            "input_tokens": 2067,
+            "output_tokens": 130,
+            "total_tokens": 2197
+        },
+        {
+            "identifier": "180_2",
+            "runtime_sec": 21.19,
+            "input_tokens": 1915,
+            "output_tokens": 95,
+            "total_tokens": 2010
+        },
+        {
+            "identifier": "205_1",
+            "runtime_sec": 20.09,
+            "input_tokens": 1919,
+            "output_tokens": 79,
+            "total_tokens": 1998
+        },
+        {
+            "identifier": "222_1",
+            "runtime_sec": 22.632,
+            "input_tokens": 1920,
+            "output_tokens": 73,
+            "total_tokens": 1993
+        },
+        {
+            "identifier": "232_2",
+            "runtime_sec": 17.052,
+            "input_tokens": 2034,
+            "output_tokens": 74,
+            "total_tokens": 2108
+        },
+        {
+            "identifier": "310_1",
+            "runtime_sec": 17.494,
+            "input_tokens": 1919,
+            "output_tokens": 72,
+            "total_tokens": 1991
+        },
+        {
+            "identifier": "311_1",
+            "runtime_sec": 15.981,
+            "input_tokens": 1899,
+            "output_tokens": 65,
+            "total_tokens": 1964
+        },
+        {
+            "identifier": "331_2",
+            "runtime_sec": 18.369,
+            "input_tokens": 1910,
+            "output_tokens": 57,
+            "total_tokens": 1967
+        },
+        {
+            "identifier": "339_1",
+            "runtime_sec": 22.873,
+            "input_tokens": 1929,
+            "output_tokens": 74,
+            "total_tokens": 2003
+        },
+        {
+            "identifier": "345_1",
+            "runtime_sec": 22.617,
+            "input_tokens": 2010,
+            "output_tokens": 86,
+            "total_tokens": 2096
+        },
+        {
+            "identifier": "392_1",
+            "runtime_sec": 19.395,
+            "input_tokens": 1881,
+            "output_tokens": 73,
+            "total_tokens": 1954
+        },
+        {
+            "identifier": "394_2",
+            "runtime_sec": 17.263,
+            "input_tokens": 1874,
+            "output_tokens": 72,
+            "total_tokens": 1946
+        },
+        {
+            "identifier": "432_1",
+            "runtime_sec": 19.066,
+            "input_tokens": 1898,
+            "output_tokens": 80,
+            "total_tokens": 1978
+        },
+        {
+            "identifier": "443_2",
+            "runtime_sec": 15.058,
+            "input_tokens": 1888,
+            "output_tokens": 65,
+            "total_tokens": 1953
+        },
+        {
+            "identifier": "445_1",
+            "runtime_sec": 21.624,
+            "input_tokens": 1997,
+            "output_tokens": 176,
+            "total_tokens": 2173
+        },
+        {
+            "identifier": "511_1",
+            "runtime_sec": 16.936,
+            "input_tokens": 1878,
+            "output_tokens": 74,
+            "total_tokens": 1952
+        },
+        {
+            "identifier": "585_1",
+            "runtime_sec": 24.753,
+            "input_tokens": 2105,
+            "output_tokens": 233,
+            "total_tokens": 2338
+        },
+        {
+            "identifier": "604_2",
+            "runtime_sec": 18.35,
+            "input_tokens": 1954,
+            "output_tokens": 57,
+            "total_tokens": 2011
+        },
+        {
+            "identifier": "616_1",
+            "runtime_sec": 20.143,
+            "input_tokens": 1876,
+            "output_tokens": 58,
+            "total_tokens": 1934
+        },
+        {
+            "identifier": "627_1",
+            "runtime_sec": 19.143,
+            "input_tokens": 1898,
+            "output_tokens": 87,
+            "total_tokens": 1985
+        },
+        {
+            "identifier": "705_1",
+            "runtime_sec": 20.19,
+            "input_tokens": 1901,
+            "output_tokens": 76,
+            "total_tokens": 1977
+        },
+        {
+            "identifier": "708_1",
+            "runtime_sec": 19.25,
+            "input_tokens": 1969,
+            "output_tokens": 75,
+            "total_tokens": 2044
+        },
+        {
+            "identifier": "715_2",
+            "runtime_sec": 14.026,
+            "input_tokens": 1917,
+            "output_tokens": 86,
+            "total_tokens": 2003
+        },
+        {
+            "identifier": "737_2",
+            "runtime_sec": 9.069,
+            "input_tokens": 1926,
+            "output_tokens": 91,
+            "total_tokens": 2017
+        },
+        {
+            "identifier": "780_1",
+            "runtime_sec": 9.449,
+            "input_tokens": 2025,
+            "output_tokens": 63,
+            "total_tokens": 2088
+        },
+        {
+            "identifier": "812_1",
+            "runtime_sec": 8.577,
+            "input_tokens": 1966,
+            "output_tokens": 58,
+            "total_tokens": 2024
+        },
+        {
+            "identifier": "835_2",
+            "runtime_sec": 8.767,
+            "input_tokens": 1908,
+            "output_tokens": 77,
+            "total_tokens": 1985
+        },
+        {
+            "identifier": "85_2",
+            "runtime_sec": 12.238,
+            "input_tokens": 1930,
+            "output_tokens": 196,
+            "total_tokens": 2126
+        },
+        {
+            "identifier": "874_2",
+            "runtime_sec": 10.093,
+            "input_tokens": 1935,
+            "output_tokens": 107,
+            "total_tokens": 2042
+        },
+        {
+            "identifier": "491_2",
+            "runtime_sec": 12.845,
+            "input_tokens": 1933,
+            "output_tokens": 211,
+            "total_tokens": 2144
+        },
+        {
+            "identifier": "696_1",
+            "runtime_sec": 12.014,
+            "input_tokens": 1934,
+            "output_tokens": 195,
+            "total_tokens": 2129
+        },
+        {
+            "identifier": "1003_2",
+            "runtime_sec": 12.669,
+            "input_tokens": 2410,
+            "output_tokens": 186,
+            "total_tokens": 2596
+        },
+        {
+            "identifier": "115_2",
+            "runtime_sec": 10.722,
+            "input_tokens": 2016,
+            "output_tokens": 120,
+            "total_tokens": 2136
+        },
+        {
+            "identifier": "407_1",
+            "runtime_sec": 14.853,
+            "input_tokens": 2062,
+            "output_tokens": 278,
+            "total_tokens": 2340
+        },
+        {
+            "identifier": "430_1",
+            "runtime_sec": 13.211,
+            "input_tokens": 2192,
+            "output_tokens": 183,
+            "total_tokens": 2375
+        },
+        {
+            "identifier": "481_2",
+            "runtime_sec": 15.494,
+            "input_tokens": 2125,
+            "output_tokens": 205,
+            "total_tokens": 2330
+        },
+        {
+            "identifier": "622_1",
+            "runtime_sec": 16.241,
+            "input_tokens": 2097,
+            "output_tokens": 290,
+            "total_tokens": 2387
+        },
+        {
+            "identifier": "699_1",
+            "runtime_sec": 11.244,
+            "input_tokens": 2099,
+            "output_tokens": 122,
+            "total_tokens": 2221
+        },
+        {
+            "identifier": "824_1",
+            "runtime_sec": 14.824,
+            "input_tokens": 2183,
+            "output_tokens": 226,
+            "total_tokens": 2409
+        },
+        {
+            "identifier": "87_2",
+            "runtime_sec": 14.92,
+            "input_tokens": 2452,
+            "output_tokens": 239,
+            "total_tokens": 2691
+        },
+        {
+            "identifier": "986_2",
+            "runtime_sec": 16.516,
+            "input_tokens": 2076,
+            "output_tokens": 268,
+            "total_tokens": 2344
+        },
+        {
+            "identifier": "996_2",
+            "runtime_sec": 13.794,
+            "input_tokens": 2026,
+            "output_tokens": 186,
+            "total_tokens": 2212
+        }
+    ]
+}

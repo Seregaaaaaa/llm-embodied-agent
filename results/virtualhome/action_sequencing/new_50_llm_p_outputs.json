@@ -1,0 +1,202 @@
+[
+    {
+        "identifier": "27_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"washing_machine\",\n      \"1001\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "417_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"washing_machine\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "850_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"washing_machine\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "954_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"washing_machine\",\n      \"1001\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "11_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"floor_lamp\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "120_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"245\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "125_2",
+        "llm_output": "```json\n{\"error\": \"LLM failed to generate valid PDDL after 3 attempts. Errors: Undeclared predicate used: not; Missing 'character' in :objects section.; No 'character' declared in :objects section.\"}\n```"
+    },
+    {
+        "identifier": "150_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "160_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "180_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"245\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "205_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"169\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "222_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "232_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"1001\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "310_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"169\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "311_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"floor_lamp\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "331_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "339_1",
+        "llm_output": "```json\n{\"error\": \"LLM failed to generate valid PDDL after 3 attempts. Errors: Undeclared predicate used: not; Missing 'character' in :objects section.; No 'character' declared in :objects section.\"}\n```"
+    },
+    {
+        "identifier": "345_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "392_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"64\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "394_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"245\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "432_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"floor_lamp\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "443_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"floor_lamp\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "445_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "511_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"245\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "585_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "604_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "616_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"64\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "627_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"floor_lamp\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "705_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"floor_lamp\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "708_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "715_2",
+        "llm_output": "```json\n{\"error\": \"LLM failed to generate valid PDDL after 3 attempts. Errors: Undeclared predicate used: is_plugged_out\"}\n```"
+    },
+    {
+        "identifier": "737_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "780_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"411\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "812_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"169\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "835_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"floor_lamp\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "85_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"245\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "874_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"light\",\n      \"169\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "491_2",
+        "llm_output": "```json\n{\"error\": \"Planner or Parser failed: Fast Downward failed to find a plan. Return code: 12\"}\n```"
+    },
+    {
+        "identifier": "696_1",
+        "llm_output": "```json\n{\"error\": \"Planner or Parser failed: Fast Downward failed to find a plan. Return code: 12\"}\n```"
+    },
+    {
+        "identifier": "1003_2",
+        "llm_output": "```json\n[]\n```"
+    },
+    {
+        "identifier": "115_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"computer\",\n      \"417\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "407_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"computer\",\n      \"417\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "430_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"computer\",\n      \"417\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "481_2",
+        "llm_output": "```json\n{\"error\": \"Planner or Parser failed: Fast Downward failed to find a plan. Return code: 12\"}\n```"
+    },
+    {
+        "identifier": "622_1",
+        "llm_output": "```json\n{\"error\": \"LLM failed to generate valid PDDL after 3 attempts. Errors: Undeclared predicate used: is_plugged_out\"}\n```"
+    },
+    {
+        "identifier": "699_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"computer\",\n      \"417\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "824_1",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"computer\",\n      \"417\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "87_2",
+        "llm_output": "```json\n[\n  {\n    \"SWITCHON\": [\n      \"laptop\",\n      \"1000\"\n    ]\n  }\n]\n```"
+    },
+    {
+        "identifier": "986_2",
+        "llm_output": "```json\n[]\n```"
+    },
+    {
+        "identifier": "996_2",
+        "llm_output": "```json\n{\"error\": \"LLM failed to generate valid PDDL after 3 attempts. Errors: Missing :goal section.\"}\n```"
+    }
+]

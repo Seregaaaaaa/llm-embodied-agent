@@ -1,0 +1,603 @@
+{
+    "11_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <floor_lamp> (1000)",
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "120_1": {
+        "executable": false,
+        "actions": [
+            "[WALK] <floor_lamp> (1000)",
+            "[GRAB] <floor_lamp> (1000)",
+            "[SWITCHON] <floor_lamp> (1000)",
+            "[WALK] <light> (411)",
+            "[PUTIN] <light> (411) <floor_lamp> (1000)",
+            "[WALK] <light> (245)",
+            "[PUTIN] <light> (245) <floor_lamp> (1000)"
+        ],
+        "error_type": "affordance_error",
+        "error_action": "[GRAB] <floor_lamp> (1000)"
+    },
+    "125_2": {
+        "executable": false,
+        "actions": [
+            {
+                "WALK": [
+                    "light",
+                    "411"
+                ]
+            },
+            {
+                "SWITCHON": [
+                    "light",
+                    "411"
+                ]
+            },
+            {
+                "PLUGOUT": [
+                    "light",
+                    "411"
+                ]
+            },
+            {
+                "PLUGIN": [
+                    "light",
+                    "411"
+                ]
+            }
+        ],
+        "error_type": "hallucination error",
+        "error_action": null
+    },
+    "150_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "160_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (1002)",
+            "[SWITCHON] <light> (1002)",
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "180_2": {
+        "executable": false,
+        "actions": [
+            "[WALK] <light> (245)",
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[WALK] <light> (245)"
+    },
+    "205_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (169)",
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "222_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "232_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (245)",
+            "[SWITCHON] <light> (245)",
+            "[WALK] <light> (1000)",
+            "[SWITCHON] <light> (1000)",
+            "[WALK] <light> (1001)",
+            "[SWITCHON] <light> (1001)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "310_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (169)",
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "311_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <floor_lamp> (1000)",
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "331_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "339_1": {
+        "executable": false,
+        "actions": [
+            {
+                "WALK": [
+                    "home_office",
+                    "319"
+                ]
+            },
+            {
+                "STANDUP": [
+                    "character",
+                    "65"
+                ]
+            },
+            {
+                "WALK": [
+                    "dining_room",
+                    "201"
+                ]
+            }
+        ],
+        "error_type": "parameter error",
+        "error_action": null
+    },
+    "345_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "392_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (64)",
+            "[SWITCHON] <light> (64)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "394_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (245)",
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "432_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <floor_lamp> (1000)",
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "443_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <floor_lamp> (1000)",
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "445_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (1000)",
+            "[SWITCHON] <light> (1000)",
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "585_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (245)",
+            "[SWITCHON] <light> (245)",
+            "[WALK] <light> (1000)",
+            "[SWITCHON] <light> (1000)",
+            "[WALK] <floor_lamp> (1001)",
+            "[SWITCHON] <floor_lamp> (1001)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "604_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (64)",
+            "[SWITCHON] <light> (64)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "627_1": {
+        "executable": false,
+        "actions": [
+            "[WALK] <dining_room> (201)",
+            "[LOOKAT] <floor_lamp> (1000)",
+            "[GRAB] <floor_lamp> (1000)",
+            "[WALK] <home_office> (319)",
+            "[PUTIN] <floor_lamp> (1000) <home_office> (319)",
+            "[WALK] <dining_room> (201)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[LOOKAT] <floor_lamp> (1000)"
+    },
+    "705_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <floor_lamp> (1000)",
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "708_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (169)",
+            "[SWITCHON] <light> (169)",
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "715_2": {
+        "executable": false,
+        "actions": [
+            {
+                "WALK": [
+                    "floor_lamp",
+                    "1000"
+                ]
+            },
+            {
+                "GRAB": [
+                    "floor_lamp",
+                    "1000"
+                ]
+            },
+            {
+                "SWITCHON": [
+                    "floor_lamp",
+                    "1000"
+                ]
+            },
+            {
+                "WALK": [
+                    "light",
+                    "169"
+                ]
+            },
+            {
+                "PLUGOUT": [
+                    "light",
+                    "169"
+                ]
+            },
+            {
+                "PLUGIN": [
+                    "light",
+                    "169"
+                ]
+            },
+            {
+                "SWITCHON": [
+                    "light",
+                    "169"
+                ]
+            }
+        ],
+        "error_type": "hallucination error",
+        "error_action": null
+    },
+    "737_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "780_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (245)",
+            "[SWITCHON] <light> (245)",
+            "[WALK] <light> (1000)",
+            "[SWITCHON] <light> (1000)",
+            "[WALK] <light> (411)",
+            "[SWITCHON] <light> (411)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "812_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (169)",
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "835_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <floor_lamp> (1000)",
+            "[SWITCHON] <floor_lamp> (1000)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "85_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (245)",
+            "[SWITCHON] <light> (245)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "874_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <light> (169)",
+            "[SWITCHON] <light> (169)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "1003_2": {
+        "executable": false,
+        "actions": [
+            "[WALK] <character> (65)",
+            "[WALK] <desk> (357)",
+            "[GRAB] <mouse> (413)",
+            "[TYPE] <mouse> (413)",
+            "[SWITCHOFF] <computer> (417)",
+            "[PUTBACK] <mouse> (413) <desk> (357)",
+            "[WALK] <walllamp> (351)",
+            "[SWITCHOFF] <walllamp> (351)"
+        ],
+        "error_type": "affordance_error",
+        "error_action": "[TYPE] <mouse> (413)"
+    },
+    "115_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <keyboard> (415)",
+            "[WALK] <computer> (417)",
+            "[PUTIN] <keyboard> (415) <computer> (417)",
+            "[SWITCHON] <computer> (417)",
+            "[TYPE] <computer> (417)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "407_1": {
+        "executable": false,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <computer> (417)",
+            "[OPEN] <computer> (417)",
+            "[WALK] <keyboard> (415)",
+            "[GRAB] <keyboard> (415)",
+            "[PUTIN] <keyboard> (415) <computer> (417)",
+            "[WALK] <computer> (417)",
+            "[SWITCHON] <computer> (417)",
+            "[TYPE] <computer> (417)"
+        ],
+        "error_type": "affordance_error",
+        "error_action": "[GRAB] <computer> (417)"
+    },
+    "430_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <keyboard> (415)",
+            "[WALK] <computer> (417)",
+            "[PUTIN] <keyboard> (415) <computer> (417)",
+            "[TYPE] <keyboard> (415)",
+            "[SWITCHON] <computer> (417)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "481_2": {
+        "executable": false,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <mouse> (413)",
+            "[WALK] <computer> (417)",
+            "[PUTIN] <mouse> (413) <computer> (417)",
+            "[TYPE] <computer> (417)",
+            "[SWITCHOFF] <computer> (417)",
+            "[WALK] <keyboard> (415)",
+            "[GRAB] <button> (1001)",
+            "[WALK] <computer> (417)",
+            "[PUTIN] <button> (1001) <computer> (417)",
+            "[SWITCHOFF] <computer> (417)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[GRAB] <button> (1001)"
+    },
+    "622_1": {
+        "executable": false,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <mouse> (413)",
+            "[WALK] <computer> (417)",
+            "[PUTIN] <mouse> (413) <computer> (417)",
+            "[WALK] <keyboard> (415)",
+            "[PUTIN] <keyboard> (415) <computer> (417)",
+            "[SWITCHON] <computer> (417)",
+            "[TYPE] <computer> (417)",
+            "[TYPE] <computer> (417)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[PUTIN] <keyboard> (415) <computer> (417)"
+    },
+    "699_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <keyboard> (415)",
+            "[WALK] <computer> (417)",
+            "[PUTIN] <keyboard> (415) <computer> (417)",
+            "[SWITCHON] <computer> (417)",
+            "[TYPE] <computer> (417)",
+            "[TYPE] <computer> (417)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "824_1": {
+        "executable": true,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <mouse> (413)",
+            "[WALK] <computer> (417)",
+            "[TYPE] <keyboard> (415)",
+            "[PUTBACK] <mouse> (413) <mousepad> (414)",
+            "[SWITCHON] <computer> (417)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "87_2": {
+        "executable": false,
+        "actions": [
+            {
+                "WALK": [
+                    "laptop",
+                    "1000"
+                ]
+            },
+            {
+                "GRAB": [
+                    "mouse",
+                    "413"
+                ]
+            },
+            {
+                "WALK": [
+                    "desk",
+                    "357"
+                ]
+            },
+            {
+                "PUTON": [
+                    "mouse",
+                    "413",
+                    "desk",
+                    "357"
+                ]
+            },
+            {
+                "WALK": [
+                    "laptop",
+                    "1000"
+                ]
+            },
+            {
+                "GRAB": [
+                    "mouse",
+                    "413"
+                ]
+            },
+            {
+                "TYPE": [
+                    "keyboard",
+                    "415"
+                ]
+            },
+            {
+                "PUTBACK": [
+                    "mouse",
+                    "413",
+                    "desk",
+                    "357"
+                ]
+            },
+            {
+                "WALK": [
+                    "laptop",
+                    "1000"
+                ]
+            },
+            {
+                "SWITCHON": [
+                    "laptop",
+                    "1000"
+                ]
+            }
+        ],
+        "error_type": "parameter error",
+        "error_action": null
+    },
+    "986_2": {
+        "executable": true,
+        "actions": [
+            "[WALK] <computer> (417)",
+            "[GRAB] <keyboard> (415)",
+            "[WALK] <computer> (417)",
+            "[TYPE] <keyboard> (415)",
+            "[SWITCHOFF] <computer> (417)",
+            "[WALK] <chair> (356)",
+            "[PUTIN] <keyboard> (415) <chair> (356)",
+            "[WALK] <bathroom> (1)"
+        ],
+        "error_type": null,
+        "error_action": null
+    },
+    "996_2": {
+        "executable": false,
+        "actions": [
+            "[WALK] <computer> (1001)",
+            "[GRAB] <keyboard> (1002)",
+            "[WALK] <computer> (1001)",
+            "[PUTIN] <keyboard> (1002) <computer> (1001)",
+            "[SWITCHON] <computer> (1001)",
+            "[TYPE] <keyboard> (1002)"
+        ],
+        "error_type": "missing_step",
+        "error_action": "[GRAB] <keyboard> (1002)"
+    }
+}

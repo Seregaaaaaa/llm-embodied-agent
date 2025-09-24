@@ -1,0 +1,202 @@
+[
+    {
+        "identifier": "scene_1_27_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_jacket.1003, washing_machine.1001)\",\n    \"ONTOP(soap.1002, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\"\n  ],\n  \"output\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_jacket.1003, washing_machine.1001)\",\n    \"ONTOP(soap.1002, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_417_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1000)\",\n    \"ONTOP(soap.1005, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1002, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1000)\",\n    \"ONTOP(clothes_shirt.1003, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"CLOSED(washing_machine.1000)\",\n    \"ON(washing_machine.1000)\",\n    \"PLUGGED_IN(washing_machine.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_850_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1000)\",\n    \"ONTOP(laundry_detergent.1002, washing_machine.1000)\",\n    \"ONTOP(clothes_pants.1001, washing_machine.1000)\",\n    \"CLOSED(washing_machine.1000)\",\n    \"ON(washing_machine.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_954_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(washing_machine.1001)\",\n    \"ONTOP(clothes_underwear.1005, washing_machine.1001)\",\n    \"ONTOP(clothes_shirt.1004, washing_machine.1001)\",\n    \"ONTOP(clothes_pants.1003, washing_machine.1001)\",\n    \"ONTOP(clothes_dress.1002, washing_machine.1001)\",\n    \"ONTOP(soap.1006, washing_machine.1001)\",\n    \"CLOSED(washing_machine.1001)\",\n    \"ON(washing_machine.1001)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_11_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_120_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_125_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"PLUGGED_IN(light.411)\",\n    \"ON(light.411)\"\n  ],\n  \"output\": [\n    \"PLUGGED_IN(light.411)\",\n    \"ON(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_150_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"ON(lightswitch.48)\"\n  ],\n  \"output\": [\n    \"ON(lightswitch.48)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_160_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.1002)\",\n    \"ON(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_180_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"ON(light.245)\"\n  ],\n  \"output\": [\n    \"ON(light.245)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_205_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_222_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_232_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"TURN_ON(light.245)\",\n    \"TURN_ON(light.1001)\",\n    \"TURN_ON(light.1000)\"\n  ],\n  \"output\": [\n    \"TURN_ON(light.245)\",\n    \"TURN_ON(light.1001)\",\n    \"TURN_ON(light.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_310_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_311_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(lightswitch.48)\",\n    \"ON(lightswitch.48)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_331_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"TURN_ON(light.411)\"\n  ],\n  \"output\": [\n    \"TURN_ON(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_345_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_392_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_394_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_432_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(lightswitch.48)\",\n    \"ON(lightswitch.48)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_443_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(floor_lamp.1000)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_445_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"OPEN(light.411)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\"\n  ],\n  \"output\": [\n    \"OPEN(light.411)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_511_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_585_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ],\n  \"output\": [\n    \"ON(light.245)\",\n    \"PLUGGED_IN(light.245)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_604_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\",\n    \"ON(light.1000)\",\n    \"PLUGGED_IN(light.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_616_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.64)\",\n    \"PLUGGED_IN(light.64)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_705_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"MOVE(character.65, bedroom.67)\",\n    \"MOVE(floor_lamp.1000, bedroom.67)\",\n    \"ON(floor_lamp.1000)\"\n  ],\n  \"output\": [\n    \"MOVE(character.65, bedroom.67)\",\n    \"MOVE(floor_lamp.1000, bedroom.67)\",\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_708_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\",\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_715_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"PLUGGED_IN(light.169)\",\n    \"ON(light.169)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_737_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.411)\",\n    \"PLUGGED_IN(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_780_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"ON(light.245)\",\n    \"ON(light.1000)\",\n    \"ON(light.411)\"\n  ],\n  \"output\": [\n    \"ON(light.245)\",\n    \"ON(light.1000)\",\n    \"ON(light.411)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_812_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_835_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(floor_lamp.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_85_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"ON(light.245)\"\n  ],\n  \"output\": [\n    \"ON(light.245)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_874_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(lightswitch.48)\",\n    \"ON(light.169)\",\n    \"PLUGGED_IN(light.169)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_491_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"HOLDS_LH(character.65, tooth_paste.1001)\",\n    \"HOLDS_RH(character.65, toothbrush.1000)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_696_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"HOLDS_RH(character.65, tooth_paste.1000)\",\n    \"HOLDS_LH(character.65, toothbrush.1001)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_1003_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ],\n  \"output\": [\n    \"SWITCHOFF\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_115_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"OPEN(computer.417)\",\n    \"ON(computer.417)\"\n  ],\n  \"output\": [\n    \"OPEN(computer.417)\",\n    \"ON(computer.417)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_407_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"OPEN(computer.417)\",\n    \"ON(computer.417)\"\n  ],\n  \"output\": [\n    \"OPEN(computer.417)\",\n    \"ON(computer.417)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_430_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ],\n  \"output\": [\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_481_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ],\n  \"output\": [\n    \"OPEN(door.47)\",\n    \"MOVE(character.65, bathroomcounter.27)\",\n    \"GRAB(mail.1000)\",\n    \"MOVE(mail.1000, bathroomcounter.27)\",\n    \"OPEN(mail.1000)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_622_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"MOVE(character.65, home_office.319)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415)\",\n    \"ON(mouse.413)\",\n    \"PLUGGED_IN(mouse.413)\",\n    \"PLUGGED_IN(keyboard.415)\",\n    \"ON(computer.417)\",\n    \"ON(keyboard.415, computer.417)\",\n    \"TYPE\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_699_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(mail.1000)\",\n    \"ONTOP(check.1001, mail.1000)\",\n    \"ONTOP(mail.1000, computer.417)\",\n    \"ON(computer.417)\",\n    \"ON(computer.417)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_824_1",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ],\n  \"output\": [\n    \"ON(computer.417)\",\n    \"TYPE\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_87_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"MOVE(laptop.1000, desk.357)\",\n    \"ON(laptop.1000, desk.357)\",\n    \"ON(laptop.1000)\",\n    \"TYPE\"\n  ],\n  \"output\": [\n    \"MOVE(laptop.1000, desk.357)\",\n    \"ON(laptop.1000, desk.357)\",\n    \"ON(laptop.1000)\",\n    \"TYPE\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_986_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [\n    \"OPEN(washingmachine.49)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ],\n  \"output\": [\n    \"OPEN(washingmachine.49)\",\n    \"TYPE\",\n    \"SWITCHOFF\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_996_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"yes\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"ON(computer.1001)\",\n    \"TYPE\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_1004_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [\n    \"OPEN(freezer.289)\",\n    \"ONTOP(food_food.1000, freezer.289)\",\n    \"CLOSED(freezer.289)\"\n  ],\n  \"output\": [\n    \"OPEN(freezer.289)\",\n    \"ONTOP(food_food.1000, freezer.289)\",\n    \"CLOSED(freezer.289)\"\n  ]\n}\n```"
+    },
+    {
+        "identifier": "scene_1_152_2",
+        "llm_output": "```json\n{\n  \"necessity_to_use_action\": \"no\",\n  \"actions_to_include\": [],\n  \"output\": [\n    \"OPEN(freezer.289)\",\n    \"INSIDE(food_food.1000, freezer.289)\",\n    \"CLOSED(freezer.289)\"\n  ]\n}\n```"
+    }
+]

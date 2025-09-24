@@ -1,0 +1,202 @@
+[
+    {
+        "identifier": "27_2",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"washing_machine\",\n      \"state\": \"PLUGGED_IN\"\n    },\n    {\n      \"name\": \"washing_machine\",\n      \"state\": \"CLOSED\"\n    },\n    {\n      \"name\": \"washing_machine\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [\n    {\n      \"from_name\": \"soap\",\n      \"relation\": \"ON\",\n      \"to_name\": \"washing_machine\"\n    },\n    {\n      \"from_name\": \"clothes_jacket\",\n      \"relation\": \"ON\",\n      \"to_name\": \"washing_machine\"\n    }\n  ],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"Walk to the kitchen\"\n    },\n    {\n      \"action\": \"FIND\",\n      \"description\": \"Find the basket of clothes\"\n    },\n    {\n      \"action\": \"PUTIN\",\n      \"description\": \"Put soap into washing_machine\"\n    },\n    {\n      \"action\": \"PUTIN\",\n      \"description\": \"Put clothes_jacket into washing_machine\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"Turn on washing_machine\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "417_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"washing_machine\", \"state\": \"PLUGGED_IN\"}},\n    {{\"name\": \"washing_machine\", \"state\": \"CLOSED\"}},\n    {{\"name\": \"washing_machine\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"clothes_pants\", \"relation\": \"ON\", \"to_name\": \"washing_machine\"}},\n    {{\"from_name\": \"clothes_shirt\", \"relation\": \"ON\", \"to_name\": \"washing_machine\"}}\n  ],\n  \"action goals\": []\n}}\n```"
+    },
+    {
+        "identifier": "850_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"washing_machine\",\n      \"state\": \"PLUGGED_IN\"\n    },\n    {\n      \"name\": \"washing_machine\",\n      \"state\": \"CLOSED\"\n    },\n    {\n      \"name\": \"washing_machine\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [\n    {\n      \"from_name\": \"clothes_pants\",\n      \"relation\": \"ON\",\n      \"to_name\": \"washing_machine\"\n    },\n    {\n      \"from_name\": \"laundry_detergent\",\n      \"relation\": \"ON\",\n      \"to_name\": \"washing_machine\"\n    }\n  ],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"Walk into laundry room\"\n    },\n    {\n      \"action\": \"OPEN\",\n      \"description\": \"Open washing machine door\"\n    },\n    {\n      \"action\": \"PUTIN\",\n      \"description\": \"Put dirty clothes into washing machine\"\n    },\n    {\n      \"action\": \"PUTIN\",\n      \"description\": \"Measure laundry detergent and place into washing machine\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"Turn dial to appropriate wash setting\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"Power on\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "954_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"washing_machine\", \"state\": \"PLUGGED_IN\"}},\n    {{\"name\": \"washing_machine\", \"state\": \"CLOSED\"}},\n    {{\"name\": \"washing_machine\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"clothes_pants\", \"relation\": \"ON\", \"to_name\": \"washing_machine\"}},\n    {{\"from_name\": \"clothes_shirt\", \"relation\": \"ON\", \"to_name\": \"washing_machine\"}},\n    {{\"from_name\": \"clothes_underwear\", \"relation\": \"ON\", \"to_name\": \"washing_machine\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"Walk to bathroom\"}},\n    {{\"action\": \"PUTIN\", \"description\": \"Put clothes in washing machine\"}},\n    {{\"action\": \"PUTIN\", \"description\": \"Put soap in washing machine\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"Turn on washing machine\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "11_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"floor_lamp\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on floor_lamp\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "120_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}},\n    {{\"name\": \"light\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"LOOKAT\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "125_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "150_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "160_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    },\n    {\n      \"name\": \"light\",\n      \"state\": \"PLUGGED_IN\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on light\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "180_2",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on light\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "205_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"Walk to the light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"Flip the light switch\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "222_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"walk to light\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on light switch\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "232_2",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on light\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "310_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"LOOKAT\",\n      \"description\": \"look at light\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on light\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "311_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"floor_lamp\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on floor_lamp\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "331_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}},\n    {{\"name\": \"light\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "339_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on light\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "345_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}},\n    {{\"name\": \"light\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"walk towards light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"switch on the light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "392_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"walk to light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "394_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}},\n    {{\"name\": \"light\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"FIND\", \"description\": \"find light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"switch on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "432_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"floor_lamp\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"Walk over to light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"flip the switch to the on position\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "443_2",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"floor_lamp\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on floor_lamp\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "445_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"Walk to living room\"\n    },\n    {\n      \"action\": \"LOOKAT\",\n      \"description\": \"Look at light switch button\"\n    },\n    {\n      \"action\": \"PRESS\",\n      \"description\": \"Press light switch button\"\n    },\n    {\n      \"action\": \"CONFIRM\",\n      \"description\": \"Confirm the light is on\"\n    },\n    {\n      \"action\": \"WALK\",\n      \"description\": \"Walk to next light switch button\"\n    },\n    {\n      \"action\": \"PRESS\",\n      \"description\": \"Press light switch button\"\n    },\n    {\n      \"action\": \"CONFIRM\",\n      \"description\": \"Confirm the light is on\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "511_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}},\n    {{\"name\": \"light\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"Walk over to light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"Turn on lights\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "585_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    },\n    {\n      \"name\": \"floor_lamp\",\n      \"state\": \"ON\"\n    },\n    {\n      \"name\": \"lights\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"walk up to the light switch in the entrance hall\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"switch on the light switch in the entrance hall\"\n    },\n    {\n      \"action\": \"WALK\",\n      \"description\": \"walk up to the light switch in the living room\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"switch on the light switch in the living room\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"switch on the floor lamp\"\n    },\n    {\n      \"action\": \"WALK\",\n      \"description\": \"walk into the adjacent kitchen\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"switch on the lights in the kitchen\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "604_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "616_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on light\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "627_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"floor_lamp\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"walk to living room\"\n    },\n    {\n      \"action\": \"LOOKAT\",\n      \"description\": \"find lamp\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"switch on floor_lamp\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "705_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"floor_lamp\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"walk to the lamp\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"switch on the lamp\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "708_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"LOOKAT\", \"description\": \"turn to the light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "715_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"walk to wall\"}},\n    {{\"action\": \"LOOKAT\", \"description\": \"find light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on lights\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "737_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}},\n    {{\"name\": \"light\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"walk to the light switch\"}},\n    {{\"action\": \"LOOKAT\", \"description\": \"look at the light switch\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on the light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "780_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}},\n    {{\"name\": \"light\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "812_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "835_2",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"floor_lamp\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"walk to the light switch\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"turn on the light\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "85_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"light\", \"state\": \"ON\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"walk in kitchen\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"switch on light\"}},\n    {{\"action\": \"WALK\", \"description\": \"walk in living room\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"switch on light\"}},\n    {{\"action\": \"WALK\", \"description\": \"walk in entrance hall\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"switch on light\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "874_2",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"light\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"walk towards bedroom\"\n    },\n    {\n      \"action\": \"OPEN\",\n      \"description\": \"open the door of the bedroom\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"switch on the lights inside the bedroom\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "491_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"toothbrush\", \"state\": \"GRABBED\"}},\n    {{\"name\": \"tooth_paste\", \"state\": \"OPEN\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"toothbrush\", \"relation\": \"HOLDS_LH\", \"to_name\": \"character\"}},\n    {{\"from_name\": \"tooth_paste\", \"relation\": \"ON\", \"to_name\": \"toothbrush\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"go to the bathroom\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "696_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"toothbrush\", \"state\": \"GRABBED\"}},\n    {{\"name\": \"tooth_paste\", \"state\": \"GRABBED\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"toothbrush\", \"relation\": \"HOLDS_LH\", \"to_name\": \"character\"}},\n    {{\"from_name\": \"tooth_paste\", \"relation\": \"HOLDS_RH\", \"to_name\": \"character\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on toothbrush\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "1003_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"computer\", \"state\": \"ON\"}},\n    {{\"name\": \"keyboard\", \"state\": \"PLUGGED_IN\"}},\n    {{\"name\": \"mouse\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"character\", \"relation\": \"FACING\", \"to_name\": \"computer\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"go to the home office\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "115_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"computer\", \"state\": \"ON\"}},\n    {{\"name\": \"keyboard\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"character\", \"relation\": \"WALK\", \"to_name\": \"home_office\"}},\n    {{\"from_name\": \"character\", \"relation\": \"SIT\", \"to_name\": \"chair\"}},\n    {{\"from_name\": \"computer\", \"relation\": \"CLOSE\", \"to_name\": \"keyboard\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on computer\"}},\n    {{\"action\": \"TYPE\", \"description\": \"type on keyboard\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "407_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"character\", \"state\": \"SITTING\"}},\n    {{\"name\": \"computer\", \"state\": \"ON\"}},\n    {{\"name\": \"address_book\", \"state\": \"OPEN\"}},\n    {{\"name\": \"keyboard\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"character\", \"relation\": \"WALK\", \"to_name\": \"home_office\"}},\n    {{\"from_name\": \"character\", \"relation\": \"SIT\", \"to_name\": \"chair\"}},\n    {{\"from_name\": \"computer\", \"relation\": \"CLOSE\", \"to_name\": \"address_book\"}},\n    {{\"from_name\": \"address_book\", \"relation\": \"ON\", \"to_name\": \"home_office\"}},\n    {{\"from_name\": \"keyboard\", \"relation\": \"ON\", \"to_name\": \"computer\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"Walk to Home office\"}},\n    {{\"action\": \"SIT\", \"description\": \"Sit on the chair\"}},\n    {{\"action\": \"SWITCHON\", \"description\": \"Switch on the computer\"}},\n    {{\"action\": \"FIND\", \"description\": \"Find address in addressbook\"}},\n    {{\"action\": \"TYPE\", \"description\": \"Type in the keyboard\"}},\n    {{\"action\": \"WRITE\", \"description\": \"Write mail\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "430_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"computer\", \"state\": \"ON\"}},\n    {{\"name\": \"desk\", \"state\": \"OPEN\"}},\n    {{\"name\": \"chair\", \"state\": \"SITTING\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"character\", \"relation\": \"SIT\", \"to_name\": \"chair\"}},\n    {{\"from_name\": \"computer\", \"relation\": \"CLOSE\", \"to_name\": \"desk\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"WALK\", \"description\": \"go to home_office\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "481_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"computer\", \"state\": \"ON\"}},\n    {{\"name\": \"keyboard\", \"state\": \"PLUGGED_IN\"}},\n    {{\"name\": \"mouse\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on computer\"}},\n    {{\"action\": \"PLUGIN\", \"description\": \"plug in the keyboard\"}},\n    {{\"action\": \"PLUGIN\", \"description\": \"plug in the mouse\"}},\n    {{\"action\": \"TYPE\", \"description\": \"type requested e-mail\"}},\n    {{\"action\": \"CLICK\", \"description\": \"click send\"}},\n    {{\"action\": \"CLOSE\", \"description\": \"close e-mail provider\"}},\n    {{\"action\": \"SWITCHOFF\", \"description\": \"turn off computer\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "622_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"character\",\n      \"state\": \"SITTING\"\n    },\n    {\n      \"name\": \"computer\",\n      \"state\": \"ON\"\n    },\n    {\n      \"name\": \"chair\",\n      \"state\": \"OCCUPIED\"\n    },\n    {\n      \"name\": \"keyboard\",\n      \"state\": \"PLUGGED_IN\"\n    },\n    {\n      \"name\": \"mouse\",\n      \"state\": \"PLUGGED_IN\"\n    }\n  ],\n  \"edge goals\": [\n    {\n      \"from_name\": \"character\",\n      \"relation\": \"SIT\",\n      \"to_name\": \"chair\"\n    },\n    {\n      \"from_name\": \"keyboard\",\n      \"relation\": \"ON\",\n      \"to_name\": \"computer\"\n    },\n    {\n      \"from_name\": \"mouse\",\n      \"relation\": \"ON\",\n      \"to_name\": \"computer\"\n    }\n  ],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"Walk to the office\"\n    },\n    {\n      \"action\": \"SWITCHON\",\n      \"description\": \"Switch the computer on\"\n    },\n    {\n      \"action\": \"TYPE\",\n      \"description\": \"Type the email on the keyboard\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "699_1",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"character\",\n      \"state\": \"SITTING\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"FIND\",\n      \"description\": \"find notebook\"\n    },\n    {\n      \"action\": \"GRAB\",\n      \"description\": \"grab notebook\"\n    },\n    {\n      \"action\": \"OPEN\",\n      \"description\": \"open notebook\"\n    },\n    {\n      \"action\": \"TYPE\",\n      \"description\": \"type email in notebook\"\n    },\n    {\n      \"action\": \"SEND\",\n      \"description\": \"send email to superior\"\n    }\n  ]\n}\n```"
+    },
+    {
+        "identifier": "824_1",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"computer\", \"state\": \"ON\"}},\n    {{\"name\": \"keyboard\", \"state\": \"PLUGGED_IN\"}},\n    {{\"name\": \"desk\", \"state\": \"OPEN\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"character\", \"relation\": \"WALK\", \"to_name\": \"home_office\"}},\n    {{\"from_name\": \"character\", \"relation\": \"SIT\", \"to_name\": \"chair\"}},\n    {{\"from_name\": \"chair\", \"relation\": \"FACING\", \"to_name\": \"desk\"}},\n    {{\"from_name\": \"computer\", \"relation\": \"ON\", \"to_name\": \"desk\"}},\n    {{\"from_name\": \"keyboard\", \"relation\": \"ON\", \"to_name\": \"desk\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on computer\"}},\n    {{\"action\": \"TYPE\", \"description\": \"type email at keyboard\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "87_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"laptop\", \"state\": \"ON\"}},\n    {{\"name\": \"mouse\", \"state\": \"PLUGGED_IN\"}},\n    {{\"name\": \"keyboard\", \"state\": \"PLUGGED_IN\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"character\", \"relation\": \"WALK\", \"to_name\": \"home_office\"}},\n    {{\"from_name\": \"character\", \"relation\": \"SIT\", \"to_name\": \"chair\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on laptop\"}},\n    {{\"action\": \"TYPE\", \"description\": \"type on keyboard\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "986_2",
+        "llm_output": "```json\n{{\n  \"node goals\": [\n    {{\"name\": \"computer\", \"state\": \"ON\"}},\n    {{\"name\": \"chair\", \"state\": \"OCCUPIED\"}}\n  ],\n  \"edge goals\": [\n    {{\"from_name\": \"character\", \"relation\": \"WALK\", \"to_name\": \"home_office\"}},\n    {{\"from_name\": \"character\", \"relation\": \"SIT\", \"to_name\": \"chair\"}},\n    {{\"from_name\": \"character\", \"relation\": \"FACING\", \"to_name\": \"computer\"}}\n  ],\n  \"action goals\": [\n    {{\"action\": \"SWITCHON\", \"description\": \"turn on computer\"}},\n    {{\"action\": \"TYPE\", \"description\": \"type on keyboard\"}}\n  ]\n}}\n```"
+    },
+    {
+        "identifier": "996_2",
+        "llm_output": "```json\n{\n  \"node goals\": [\n    {\n      \"name\": \"character\",\n      \"state\": \"SITTING\"\n    },\n    {\n      \"name\": \"chair\",\n      \"state\": \"OCCUPIED\"\n    },\n    {\n      \"name\": \"computer\",\n      \"state\": \"ON\"\n    }\n  ],\n  \"edge goals\": [],\n  \"action goals\": [\n    {\n      \"action\": \"WALK\",\n      \"description\": \"go to bedroom\"\n    },\n    {\n      \"action\": \"SIT\",\n      \"description\": \"sit on chair\"\n    },\n    {\n      \"action\": \"LOOKAT\",\n      \"description\": \"look at computer\"\n    },\n    {\n      \"action\": \"TYPE\",\n      \"description\": \"type on keyboard\"\n    }\n  ]\n}\n```"
+    }
+]
