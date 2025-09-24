@@ -176,7 +176,7 @@ The project includes comprehensive logging and trace generation for debugging co
 
 ## 📜 Technical Report
 
-For a detailed analysis of the methods, systematic error breakdown, and discussion of the proposed improvements, please refer to the [**Technical Report**](./docs/MODULE_1_REPORT.md).
+For a detailed analysis of the methods, systematic error breakdown, and discussion of the proposed improvements, please refer to the [**Report**](./docs/report.md).
 
 The technical report covers:
 
